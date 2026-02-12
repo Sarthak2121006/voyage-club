@@ -11,34 +11,14 @@ export interface MembershipPlan {
 
 export const membershipPlans: MembershipPlan[] = [
   {
-    id: "platinum",
-    name: "Platinum",
-    price: 2500000,
-    priceLabel: "₹25,00,000",
-    pointsPerYear: 50000,
-    stayDuration: "Unlimited stays (up to 60 nights/year)",
-    apartmentAccess: "7★ Ultra Luxury",
-    color: "from-[hsl(43,10%,75%)] to-[hsl(43,20%,55%)]",
-  },
-  {
-    id: "gold",
-    name: "Gold",
-    price: 1500000,
-    priceLabel: "₹15,00,000",
-    pointsPerYear: 30000,
-    stayDuration: "Up to 40 nights/year",
-    apartmentAccess: "5★ Premium",
+    id: "premium",
+    name: "Premium",
+    price: 1400000,
+    priceLabel: "₹14,00,000",
+    pointsPerYear: 40000,
+    stayDuration: "Up to 45 nights/year",
+    apartmentAccess: "All (4★ / 5★ / 7★)",
     color: "from-[hsl(43,65%,52%)] to-[hsl(43,60%,38%)]",
-  },
-  {
-    id: "silver",
-    name: "Silver",
-    price: 800000,
-    priceLabel: "₹8,00,000",
-    pointsPerYear: 15000,
-    stayDuration: "Up to 20 nights/year",
-    apartmentAccess: "4★ Classic",
-    color: "from-[hsl(0,0%,65%)] to-[hsl(0,0%,45%)]",
   },
 ];
 

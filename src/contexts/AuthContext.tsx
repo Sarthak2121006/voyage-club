@@ -55,8 +55,7 @@ export const AuthProvider = ({ children }: { children: ReactNode }) => {
   };
 
   const register = (data: Omit<Member, "id" | "points" | "bookings" | "joinDate">) => {
-    const plan = data.membershipPlan;
-    const points = plan === "platinum" ? 50000 : plan === "gold" ? 30000 : 15000;
+    const points = 40000;
     const newMember: Member = {
       ...data,
       id: `m${Date.now()}`,
