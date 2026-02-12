@@ -7,8 +7,8 @@ import { toast } from "sonner";
 
 const Register = () => {
   const [searchParams] = useSearchParams();
-  const planId = searchParams.get("plan") || "gold";
-  const plan = membershipPlans.find((p) => p.id === planId) || membershipPlans[1];
+  const planId = searchParams.get("plan") || "premium";
+  const plan = membershipPlans.find((p) => p.id === planId) || membershipPlans[0];
   const navigate = useNavigate();
   const { register } = useAuth();
 

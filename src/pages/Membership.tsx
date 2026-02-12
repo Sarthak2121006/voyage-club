@@ -16,19 +16,12 @@ const Membership = () => {
           </p>
         </div>
 
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
-          {membershipPlans.map((plan, i) => (
+        <div className="flex justify-center">
+          {membershipPlans.map((plan) => (
             <div
               key={plan.id}
-              className={`luxury-card relative p-8 flex flex-col ${
-                i === 0 ? "border-primary/40 shadow-[0_0_40px_rgba(212,175,55,0.15)]" : ""
-              }`}
+              className="luxury-card relative p-8 flex flex-col max-w-md w-full border-primary/40 shadow-[0_0_40px_rgba(212,175,55,0.15)]"
             >
-              {i === 0 && (
-                <div className="absolute -top-3 left-1/2 -translate-x-1/2 bg-primary text-primary-foreground text-xs font-bold px-4 py-1 rounded-full">
-                  Most Popular
-                </div>
-              )}
               <div className={`w-full h-2 rounded-full bg-gradient-to-r ${plan.color} mb-6`} />
               <h2 className="font-heading text-2xl font-bold mb-2">{plan.name}</h2>
               <p className="text-3xl font-bold text-primary mb-1">{plan.priceLabel}</p>
@@ -59,13 +52,9 @@ const Membership = () => {
 
               <Link
                 to={`/register?plan=${plan.id}`}
-                className={`text-center py-3 rounded-md font-semibold transition-opacity hover:opacity-90 ${
-                  i === 0
-                    ? "bg-primary text-primary-foreground"
-                    : "border border-primary/30 text-primary hover:bg-primary/10"
-                }`}
+                className="text-center py-3 rounded-md font-semibold transition-opacity hover:opacity-90 bg-primary text-primary-foreground"
               >
-                Select {plan.name}
+                Become a Member
               </Link>
             </div>
           ))}

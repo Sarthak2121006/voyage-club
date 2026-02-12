@@ -18,8 +18,8 @@ const Payment = () => {
   const navigate = useNavigate();
   const { register } = useAuth();
 
-  const planId = searchParams.get("plan") || "gold";
-  const plan = membershipPlans.find((p) => p.id === planId) || membershipPlans[1];
+  const planId = searchParams.get("plan") || "premium";
+  const plan = membershipPlans.find((p) => p.id === planId) || membershipPlans[0];
   const formData = (location.state as any)?.formData;
 
   const [method, setMethod] = useState("");
