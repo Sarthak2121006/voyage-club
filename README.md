@@ -1,73 +1,76 @@
-# Welcome to your Lovable project
+# Voyage Club
 
-## Project info
+A luxury travel and private residence membership web application for browsing global destinations, booking curated apartments, managing memberships, and tracking stays.
 
-**URL**: https://lovable.dev/projects/REPLACE_WITH_PROJECT_ID
+---
 
-## How can I edit this code?
+## Features
 
-There are several ways of editing your application.
+- **Membership Plans (`/membership`):** Explore annual residence membership tiers (4★ / 5★ / 7★ apartment access, annual points, and stay durations).
+- **Global Destinations (`/countries`, `/countries/:countryId`):** Browse curated countries and cities across the UAE, USA, UK, France, Japan, and more.
+- **Luxury Apartments (`/apartments`):** Filter and view residences across luxury tiers.
+- **Booking & Payments (`/booking`, `/payment`):** Select stays, manage dates, and complete membership or booking payments.
+- **Authentication & Member Dashboard (`/login`, `/register`, `/dashboard`):** User registration, login, and personal stay/points management.
+- **Admin Panel (`/admin`):** Manage listings, memberships, and bookings.
 
-**Use Lovable**
+---
 
-Simply visit the [Lovable Project](https://lovable.dev/projects/REPLACE_WITH_PROJECT_ID) and start prompting.
+## Tech Stack
 
-Changes made via Lovable will be committed automatically to this repo.
+- **Framework:** React 18, TypeScript, Vite
+- **UI & Styling:** Tailwind CSS, shadcn/ui (Radix UI primitives), Lucide React
+- **Routing & State:** React Router DOM, TanStack React Query
+- **Forms & Validation:** React Hook Form, Zod
+- **Charts & Testing:** Recharts, Vitest, Testing Library
 
-**Use your preferred IDE**
+---
 
-If you want to work locally using your own IDE, you can clone this repo and push changes. Pushed changes will also be reflected in Lovable.
+## Project Structure
 
-The only requirement is having Node.js & npm installed - [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating)
+```text
+voyage-club/
+├── public/
+├── src/
+│   ├── assets/          # Apartment & hero imagery
+│   ├── components/      # Navbar, Footer, and shadcn/ui components
+│   ├── contexts/        # AuthContext
+│   ├── data/            # Membership plans, countries, cities, and listings (siteData.ts)
+│   ├── hooks/           # Custom hooks
+│   ├── lib/             # Utilities
+│   ├── pages/           # Index, Membership, Countries, Cities, Apartments, Booking, Payment, Dashboard, Admin, Login, Register
+│   └── test/            # Vitest setup and tests
+├── index.html
+├── package.json
+├── tailwind.config.ts
+└── vite.config.ts
+```
 
-Follow these steps:
+---
+
+## Getting Started
+
+### Prerequisites
+
+- Node.js (v18+ recommended) and npm (or Bun)
+
+### Installation & Local Development
 
 ```sh
-# Step 1: Clone the repository using the project's Git URL.
-git clone <YOUR_GIT_URL>
+# 1. Clone the repository
+git clone https://github.com/Sarthak2121006/voyage-club.git
+cd voyage-club
 
-# Step 2: Navigate to the project directory.
-cd <YOUR_PROJECT_NAME>
+# 2. Install dependencies
+npm install
 
-# Step 3: Install the necessary dependencies.
-npm i
-
-# Step 4: Start the development server with auto-reloading and an instant preview.
+# 3. Start the development server
 npm run dev
 ```
 
-**Edit a file directly in GitHub**
+### Available Scripts
 
-- Navigate to the desired file(s).
-- Click the "Edit" button (pencil icon) at the top right of the file view.
-- Make your changes and commit the changes.
-
-**Use GitHub Codespaces**
-
-- Navigate to the main page of your repository.
-- Click on the "Code" button (green button) near the top right.
-- Select the "Codespaces" tab.
-- Click on "New codespace" to launch a new Codespace environment.
-- Edit files directly within the Codespace and commit and push your changes once you're done.
-
-## What technologies are used for this project?
-
-This project is built with:
-
-- Vite
-- TypeScript
-- React
-- shadcn-ui
-- Tailwind CSS
-
-## How can I deploy this project?
-
-Simply open [Lovable](https://lovable.dev/projects/REPLACE_WITH_PROJECT_ID) and click on Share -> Publish.
-
-## Can I connect a custom domain to my Lovable project?
-
-Yes, you can!
-
-To connect a domain, navigate to Project > Settings > Domains and click Connect Domain.
-
-Read more here: [Setting up a custom domain](https://docs.lovable.dev/features/custom-domain#custom-domain)
+- `npm run dev` — Start the Vite development server
+- `npm run build` — Build the production bundle
+- `npm run preview` — Preview the production build locally
+- `npm run lint` — Run ESLint
+- `npm run test` — Run the Vitest test suite
